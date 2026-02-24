@@ -11,3 +11,4 @@ wheels/
 
 # Manual files
 game_state.jsonl
+game_events.jsonl
